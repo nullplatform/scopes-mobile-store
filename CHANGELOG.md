@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.1](https://github.com/nullplatform/scopes-mobile-store/compare/v0.6.0...v0.6.1) (2026-12-16)
+
+
+### Bug Fixes
+
+* **deps:** bump nullplatform/scopes/worker-bridge from 2.0.7 to 2.0.9 ([#33](https://github.com/nullplatform/scopes-mobile-store/issues/33)) ([ecc28a8](https://github.com/nullplatform/scopes-mobile-store/commit/ecc28a899c5773a3977315b0fd8b346a8845b958))
+
 ## [0.6.0](https://github.com/nullplatform/scopes-mobile-store/compare/v0.5.3...v0.6.0) (2026-11-23)
 
 
